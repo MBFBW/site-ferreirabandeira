@@ -18,3 +18,8 @@ Todas as páginas são geradas por `python3 tools/build.py`:
    - `corpo`: HTML com `<p>`, `<h4>`, `<ul>` e, no fim, `<p class="lei">Base legal: ...</p>`.
 2. Rode `python3 tools/build.py`.
 3. Faça commit e push. O artigo ganha página própria em `/artigos/slug/`, entra na página inicial, no índice e no sitemap.
+
+## Posts das redes sociais
+
+- `tools/redes/gerar.py post.json pasta/`: gera as imagens 1080x1350 de um carrossel (modelo visual em `tools/redes/estilo.css`).
+- As imagens publicadas ficam em `midia/redes/AAAA-MM-DD-slug/`, para que o Metricool as busque por endereço público.
