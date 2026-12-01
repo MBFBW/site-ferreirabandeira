@@ -187,3 +187,27 @@
   },true);
   document.addEventListener('fb:lead',function(e){var d=e.detail||{};evento('generate_lead',{via:d.via,assunto:d.assunto,pagina:location.pathname});});
 })();
+
+/* ===== Convite para avaliar o escritório no Google ===== */
+(function(){
+  var LINK='https://g.page/r/CWSIjDpMiESFEBI/review', KEY='fb_avaliacao_fechada', DIAS=30;
+  if(/politica-de-privacidade/.test(location.pathname))return;
+  try{var t=+localStorage.getItem(KEY)||0;if(t&&Date.now()-t<DIAS*864e5)return;}catch(e){}
+  var box=document.createElement('aside');
+  box.className='av';box.setAttribute('aria-label','Avalie o escritório no Google');
+  box.innerHTML='<button type="button" class="av-x" aria-label="Fechar">×</button><div class="av-est" aria-hidden="true">★★★★★</div><b>Já foi atendido pelo escritório?</b><p>Sua avaliação no Google ajuda outras pessoas a encontrarem orientação jurídica.</p><a class="av-bt" href="'+LINK+'" target="_blank" rel="noopener">Avaliar no Google</a>';
+  function fechar(){box.classList.remove('on');try{localStorage.setItem(KEY,String(Date.now()));}catch(e){}}
+  box.querySelector('.av-x').addEventListener('click',fechar);
+  box.querySelector('.av-bt').addEventListener('click',function(){try{if(window.gtag)gtag('event','clique_avaliacao',{pagina:location.pathname});}catch(e){}fechar();});
+  var mostrado=false;
+  function mostrar(){
+    if(mostrado)return;
+    var ck=document.querySelector('.ck.on');if(ck){setTimeout(mostrar,4000);return;}
+    mostrado=true;document.body.appendChild(box);requestAnimationFrame(function(){requestAnimationFrame(function(){box.classList.add('on');});});
+  }
+  function iniciar(){
+    setTimeout(mostrar,15000);
+    window.addEventListener('scroll',function s(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.45){window.removeEventListener('scroll',s);setTimeout(mostrar,800);}},{passive:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar();
+})();
