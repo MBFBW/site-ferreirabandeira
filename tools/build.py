@@ -53,7 +53,7 @@ FOOTER = '''<footer class="base">
       </div>
       <div>
         <h4>Contato</h4>
-        <ul><li><a class="wa-link" href="https://wa.me/5541988107330" target="_blank" rel="noopener">(41) 98810-7330</a></li><li><a href="mailto:mbandeira.adv@gmail.com">mbandeira.adv@gmail.com</a></li><li>Seg. a sex., das 9h às 18h</li><li><a href="/politica-de-privacidade/">Política de privacidade</a></li><li><a href="https://g.page/r/CWSIjDpMiESFEBI/review" target="_blank" rel="noopener">Avalie o escritório no Google</a></li><li><a href="#" data-cookies>Preferências de cookies</a></li></ul>
+        <ul><li><a class="wa-link" href="https://wa.me/5541988107330" target="_blank" rel="noopener">(41) 98810-7330</a></li><li><a href="mailto:mbandeira.adv@gmail.com">mbandeira.adv@gmail.com</a></li><li>Seg. a sex., das 9h às 18h</li><li><a href="/politica-de-privacidade/">Política de privacidade</a></li><li><a href="https://www.instagram.com/advocaciaferreirabandeira/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61596071926872" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://g.page/r/CWSIjDpMiESFEBI/review" target="_blank" rel="noopener">Avalie o escritório no Google</a></li><li><a href="#" data-cookies>Preferências de cookies</a></li></ul>
       </div>
     </div>
     <div class="legal">
@@ -66,6 +66,7 @@ FOOTER = '''<footer class="base">
 ORG = {"@type": "LegalService", "@id": SITE + "/#escritorio", "name": "Ferreira Bandeira Advocacia",
        "url": SITE + "/", "telephone": "+55-41-98810-7330", "email": "mbandeira.adv@gmail.com",
        "image": SITE + "/compartilhar.png", "logo": SITE + "/assets/logo-cor.png",
+       "sameAs": ["https://www.instagram.com/advocaciaferreirabandeira/", "https://www.facebook.com/profile.php?id=61596071926872"],
        "areaServed": [{"@type": "City", "name": "São José dos Pinhais"}, {"@type": "City", "name": "Curitiba"}, {"@type": "Country", "name": "Brasil"}],
        "address": {"@type": "PostalAddress", "addressLocality": "São José dos Pinhais", "addressRegion": "PR", "addressCountry": "BR"},
        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}],
