@@ -173,6 +173,31 @@ def faq_html(faq):
 ASSUNTO_FORM = {'Família': 'Família', 'Imobiliário': 'Direito Imobiliário', 'Condomínios': 'Condomínio', 'Execuções': 'Execução ou cobrança'}
 
 
+ART_SERV = {
+    'citacao-em-execucao-o-que-fazer': ['execucoes'],
+    'condomino-inadimplente-o-que-o-condominio-pode-fazer': ['condominios'],
+    'divorcio-em-cartorio-como-funciona': ['divorcio', 'partilha-de-bens'],
+    'pensao-alimenticia-ate-quando-e-atraso': ['pensao-alimenticia', 'execucao-de-alimentos'],
+    'usucapiao-prazos-para-regularizar-imovel': ['usucapiao', 'direito-imobiliario'],
+    'como-pedir-pensao-alimenticia': ['pensao-alimenticia', 'execucao-de-alimentos'],
+    'guarda-compartilhada-como-funciona': ['guarda-de-filhos'],
+    'uniao-estavel-ou-casamento-diferencas': ['uniao-estavel', 'partilha-de-bens'],
+    'alienacao-parental-o-que-e-e-o-que-fazer': ['guarda-de-filhos'],
+    'distrato-imovel-na-planta-quanto-recebo-de-volta': ['direito-imobiliario'],
+}
+HUB_AREA = {'direito-de-familia': 'Família', 'advogado-de-familia-curitiba': 'Família', 'direito-imobiliario': 'Direito Imobiliário', 'condominios': 'Condomínios', 'execucoes': 'Execuções'}
+ARTS = []
+
+
+def artigos_do_servico(slug):
+    diretos = [a for a in ARTS if slug in ART_SERV.get(a['slug'], [])]
+    area = HUB_AREA.get(slug)
+    extra = [a for a in ARTS if area and a['area'] == area and a not in diretos]
+    if not diretos and not extra:
+        extra = ARTS[:3] if slug in ('advogado-sao-jose-dos-pinhais', 'advogado-online') else []
+    return (diretos + extra)[:3]
+
+
 def pagina_servico(s, todos):
     url = f'{SITE}/{s["slug"]}/'
     itens = [('Início', '/')]
@@ -185,6 +210,14 @@ def pagina_servico(s, todos):
     else:
         rel = [x for x in todos if x['slug'] != s['slug'] and x['grupo'] == s['grupo'] and x['grupo'] != 'Atendimento' or (x['slug'] == 'direito-de-familia' and s['slug'] != 'direito-de-familia')][:6]
     rel_html = ''.join(f'<a href="/{x["slug"]}/"><b>{esc(x["titulo"])}</b><span>{esc(x["descricao"][:90].rsplit(" ", 1)[0])}…</span></a>' for x in rel)
+    arts_rel = artigos_do_servico(s['slug'])
+    bloco_artigos = (f'''<section class="band">
+    <div class="wrap">
+      <div class="eyebrow">Para entender melhor</div>
+      <h2 class="sec-title" style="font-size:clamp(24px,3vw,32px)">Artigos sobre o tema</h2>
+      <div class="posts">{''.join(card_artigo(a) for a in arts_rel)}</div>
+    </div>
+  </section>''') if arts_rel else ''
     schemas = [ORG,
                {"@type": "Service", "name": s['titulo'], "serviceType": s['titulo'], "provider": {"@id": SITE + "/#escritorio"}, "areaServed": [{"@type": "City", "name": "Curitiba"}, {"@type": "City", "name": "São José dos Pinhais"}, {"@type": "Country", "name": "Brasil"}], "url": url, "description": s['descricao']},
                {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s['faq']]},
@@ -218,6 +251,7 @@ def pagina_servico(s, todos):
       <div class="rel-grid">{rel_html}</div>
     </div>
   </section>
+  {bloco_artigos}
   {CONTATO}
 </main>
 '''
@@ -240,7 +274,10 @@ def pagina_artigo(a, outros):
     url = f'{SITE}/artigos/{a["slug"]}/'
     titulo_txt = re.sub('<[^>]+>', '', a['titulo'])
     itens = [('Início', '/'), ('Artigos', '/artigos/'), (titulo_txt, None)]
-    area_link = AREA_LINK.get(a['area'], '/#areas')
+    serv = [x for x in SERVICOS if x['slug'] in ART_SERV.get(a['slug'], [])]
+    area_link = f"/{serv[0]['slug']}/" if serv else AREA_LINK.get(a['area'], '/#areas')
+    area_nome = serv[0]['titulo'] if serv else a['area']
+    outros = sorted(outros, key=lambda o: (o['area'] != a['area'],))
     schemas = [ORG,
                {"@type": "BlogPosting", "headline": titulo_txt, "description": a['resumo'], "datePublished": a['data'], "dateModified": a['data'],
                 "inLanguage": "pt-BR", "mainEntityOfPage": url, "image": SITE + "/compartilhar.png",
@@ -263,7 +300,7 @@ def pagina_artigo(a, outros):
     <div class="wrap pg-grid">
       <article class="prosa artigo">
         {a['corpo']}
-        <p class="aviso-info">Este artigo tem caráter exclusivamente informativo e não substitui a análise do caso concreto por um advogado. Saiba mais sobre <a href="{area_link}">{esc(a['area'])}</a>.</p>
+        <p class="aviso-info">Este artigo tem caráter exclusivamente informativo e não substitui a análise do caso concreto por um advogado. Saiba mais em <a href="{area_link}">{esc(area_nome)}</a>.</p>
       </article>
       {lateral(ASSUNTO_FORM.get(a['area'], 'Outro assunto cível'))}
     </div>
@@ -337,6 +374,7 @@ def grava(rel, conteudo):
 def main():
     arts = [json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(RAIZ, 'conteudo', 'artigos', '*.json'))]
     arts.sort(key=lambda a: (a['data'], a['slug']), reverse=True)
+    ARTS[:] = arts
     # página inicial
     home = TPL.replace('{{V}}', V).replace('{{ARTIGOS_HOME}}', '\n'.join(card_artigo(a) for a in arts[:6]))
     home = home.replace('\n  <section class="band familia"', '\n' + SELOS + '\n\n  <section class="band familia"', 1)
