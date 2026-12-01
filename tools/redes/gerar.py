@@ -14,6 +14,8 @@ Formato do JSON:
     {"tipo": "fechamento", "tag": "...", "titulo": "...", "itens": ["..."]}
   ]
 }
+Campo opcional "formato": "carrossel" (padrão, 1080x1350) ou "story" (1080x1920, com
+espaço livre embaixo para a figurinha de link). Com um único slide, o contador "1/1" some.
 Textos aceitam <b>negrito</b>. Gera 1.jpg, 2.jpg... na pasta de saída.
 Requer Playwright (Node) e as fontes Montserrat e Bitter instaladas.
 """
@@ -36,7 +38,7 @@ def lei(s):
 
 
 def slide(s, i, n):
-    num = f'<div class="n">{i}/{n}</div>'
+    num = f'<div class="n">{i}/{n}</div>' if n > 1 else ''
     t = s['tipo']
     if t == 'capa':
         corpo = (f'<div class="big">{s.get("emoji", "")}</div>'
@@ -69,13 +71,18 @@ def main():
     os.makedirs(saida, exist_ok=True)
     css = open(os.path.join(AQUI, 'estilo.css'), encoding='utf-8').read()
     css += ('\n.list p{padding-left:56px;position:relative;font-size:36px;margin-bottom:22px}')
+    story = spec.get('formato') == 'story'
+    W, Hh = 1080, (1920 if story else 1350)
+    if story:
+        css += ('\n.s{height:1920px;padding-top:230px}.foot{bottom:130px}.n{top:150px}'
+                '.swipe{display:none}')
     sl = spec['slides']
     corpo = ''.join(slide(s, i + 1, len(sl)) for i, s in enumerate(sl))
     doc = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>{css}</style></head><body>{corpo}</body></html>'
     tmp = tempfile.mkdtemp()
     open(os.path.join(tmp, 'p.html'), 'w', encoding='utf-8').write(doc)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();"
-          "const p=await b.newPage({viewport:{width:1080,height:1350}});"
+          f"const p=await b.newPage({{viewport:{{width:{W},height:{Hh}}}}});"
           f"await p.goto('file://{tmp}/p.html');await p.waitForTimeout(500);"
           f"for(let i=1;i<={len(sl)};i++){{await p.locator('#s'+i).screenshot({{path:'{tmp}/'+i+'.png'}});}}"
           "await b.close();})();")
