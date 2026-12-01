@@ -184,6 +184,8 @@ ART_SERV = {
     'uniao-estavel-ou-casamento-diferencas': ['uniao-estavel', 'partilha-de-bens'],
     'alienacao-parental-o-que-e-e-o-que-fazer': ['guarda-de-filhos'],
     'distrato-imovel-na-planta-quanto-recebo-de-volta': ['direito-imobiliario'],
+    'inventario-em-cartorio-quando-pode': ['partilha-de-bens', 'direito-de-familia'],
+    'existe-tabela-de-pensao-alimenticia-30-por-cento': ['pensao-alimenticia', 'execucao-de-alimentos'],
 }
 HUB_AREA = {'direito-de-familia': 'Família', 'advogado-de-familia-curitiba': 'Família', 'direito-imobiliario': 'Direito Imobiliário', 'condominios': 'Condomínios', 'execucoes': 'Execuções'}
 ARTS = []
