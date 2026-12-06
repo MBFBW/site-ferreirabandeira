@@ -1,0 +1,74 @@
+{
+ "area": "Família",
+ "titulo": "Quiz: o 13º entra na pensão alimentícia?",
+ "data_hora": "2026-12-07T12:00:00-03:00",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "💰",
+   "tag": "Quiz · Família",
+   "titulo": "O 13º entra na pensão?",
+   "subtitulo": "Duas perguntas para testar o que você sabe."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 1",
+   "titulo": "A pensão é um percentual do salário. Ela incide sobre o 13º?",
+   "paragrafos": [
+    "<b>A)</b> Não, nunca.",
+    "<b>B)</b> Sim, em regra.",
+    "<b>C)</b> Só se o juiz determinar de novo a cada ano.",
+    "A resposta está no próximo slide →"
+   ],
+   "lei": ""
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B: sim, em regra",
+   "paragrafos": [
+    "A pensão fixada em percentual do vencimento abrange o <b>13º salário</b> e o <b>terço de férias</b>.",
+    "A exceção é quando o acordo ou a decisão diz expressamente o contrário."
+   ],
+   "lei": "STJ, Tema Repetitivo 192"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 2",
+   "titulo": "E se a pensão for um valor fixo, em reais?",
+   "paragrafos": [
+    "<b>A)</b> Vale a mesma regra do percentual.",
+    "<b>B)</b> É preciso ler o acordo ou a decisão.",
+    "A resposta está no próximo slide →"
+   ],
+   "lei": ""
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B: leia o documento",
+   "paragrafos": [
+    "A tese do STJ trata da pensão fixada em <b>percentual</b> do vencimento.",
+    "No valor fixo, o ponto de partida é o que foi escrito: há parcela extra em dezembro? Quem paga o quê?"
+   ],
+   "lei": "STJ, Tema Repetitivo 192"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Resumo",
+   "titulo": "Antes de o 13º cair na conta",
+   "itens": [
+    "Releia o acordo ou a decisão.",
+    "Veja se a pensão é em percentual ou em valor fixo.",
+    "Procure menção ao 13º e às férias.",
+    "A situação financeira mudou? O valor pode ser revisto (Código Civil, art. 1.699)."
+   ]
+  }
+ ],
+ "legenda": "💰 Dezembro chegou, e com ele a dúvida: o 13º entra na conta da pensão alimentícia?\n\nArraste para o lado e responda ao quiz. Depois, conte nos comentários quantas você acertou.\n\nSalve e compartilhe com quem paga ou recebe pensão.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/artigos/existe-tabela-de-pensao-alimenticia-30-por-cento/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PensãoAlimentícia #DécimoTerceiro #DireitoDeFamília #Alimentos #SãoJoséDosPinhais",
+ "legenda_linkedin": "O 13º salário entra no cálculo da pensão alimentícia?\n\nQuando a pensão é fixada em percentual do vencimento, a resposta é sim, em regra.\n\nO STJ firmou, no Tema Repetitivo 192, que essa base abrange o 13º salário e o terço constitucional de férias.\nA exceção é a disposição expressa em sentido contrário.\nJá na pensão em valor fixo, o ponto de partida é o texto do acordo ou da decisão.\nSe a situação financeira mudou, o valor pode ser revisto (Código Civil, art. 1.699).\n\nVale compartilhar com contadores e profissionais de RH que processam a folha de dezembro.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/artigos/existe-tabela-de-pensao-alimenticia-30-por-cento/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #PensãoAlimentícia #RecursosHumanos",
+ "fontes": [
+  "https://scon.stj.jus.br/SCON/jt/doc.jsp?livre=%2765%27.tit.",
+  "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf"
+ ]
+}

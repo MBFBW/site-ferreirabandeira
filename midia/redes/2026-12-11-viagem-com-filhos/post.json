@@ -1,0 +1,73 @@
+{
+ "area": "Família",
+ "titulo": "Passo a passo: viagem de férias com os filhos",
+ "data_hora": "2026-12-11T12:00:00-03:00",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "✈️",
+   "tag": "Passo a passo",
+   "titulo": "Férias: a criança pode viajar sem autorização?",
+   "subtitulo": "Confira antes de comprar a passagem."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 1",
+   "titulo": "No Brasil, com a família",
+   "paragrafos": [
+    "Menor de 16 anos <b>não precisa</b> de autorização judicial para viajar com o pai, a mãe, avós, irmãos ou tios maiores de idade.",
+    "Leve documento que comprove o parentesco."
+   ],
+   "lei": "ECA, art. 83, § 1º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 2",
+   "titulo": "No Brasil, com amigos",
+   "paragrafos": [
+    "Com outro adulto, é preciso autorização <b>expressa</b> do pai, da mãe ou do responsável.",
+    "Sozinho, o menor de 16 anos também precisa de autorização para sair da comarca. Verifique antes."
+   ],
+   "lei": "ECA, art. 83"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 3",
+   "titulo": "Para o exterior",
+   "paragrafos": [
+    "Vale para todos os menores de 18 anos.",
+    "<b>Com um dos pais:</b> o outro autoriza, com firma reconhecida.",
+    "<b>Sozinho ou com terceiros:</b> ambos autorizam."
+   ],
+   "lei": "ECA, art. 84; Resolução CNJ 131/2011"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 4",
+   "titulo": "Prepare o documento",
+   "paragrafos": [
+    "Para o exterior, a autorização em papel vai em <b>duas vias</b> originais. Sem prazo escrito, vale por dois anos.",
+    "Há também a versão eletrônica (AEV), pelo e-Notariado. Assinatura gov.br não a substitui."
+   ],
+   "lei": "Resolução CNJ 131/2011; Ministério da Justiça"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Passo 5",
+   "titulo": "Antes de embarcar",
+   "itens": [
+    "Confira o acordo ou a decisão sobre as férias.",
+    "Combine datas e destino por escrito.",
+    "Viagem ao exterior sem o consentimento do outro genitor? É preciso autorização judicial.",
+    "Não deixe para a última semana."
+   ]
+  }
+ ],
+ "legenda": "✈️ Vai viajar com as crianças nas férias? Um documento esquecido pode impedir o embarque.\n\nArraste para o lado e veja quando a autorização é necessária, no Brasil e no exterior.\n\nSalve e compartilhe com quem já está de malas prontas.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/guarda-de-filhos/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#ViagemComCrianças #PaisSeparados #DireitoDeFamília #Férias #SãoJoséDosPinhais",
+ "legenda_linkedin": "Férias com os filhos: um erro comum é descobrir no embarque que faltava a autorização.\n\nNo Brasil, o menor de 16 anos pode viajar com pai, mãe, avós, irmãos ou tios maiores, com prova do parentesco (ECA, art. 83).\nCom outro adulto, é preciso autorização expressa do pai, da mãe ou do responsável.\nPara o exterior, a regra alcança todos os menores de 18 anos.\nCom um só dos pais, o outro autoriza, com firma reconhecida (ECA, art. 84).\nSozinho ou com terceiros, ambos autorizam (Resolução CNJ 131/2011).\n\nVale compartilhar com psicólogos, escolas e agências que atendem famílias nesta época.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/guarda-de-filhos/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #Férias #GuardaCompartilhada",
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+  "https://www.cnj.jus.br/wp-content/uploads/2016/07/resolucao_gp_131_2011.pdf",
+  "https://www.gov.br/mj/pt-br/assuntos/noticias/vai-viajar-com-criancas-para-o-exterior-saiba-quais-cuidados-adotar-antes-do-embarque"
+ ]
+}

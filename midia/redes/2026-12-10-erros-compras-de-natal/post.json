@@ -1,0 +1,79 @@
+{
+ "area": "Consumidor",
+ "titulo": "5 erros comuns nas compras de Natal",
+ "data_hora": "2026-12-10T12:00:00-03:00",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🎁",
+   "tag": "Erros comuns",
+   "titulo": "5 erros nas compras de Natal",
+   "subtitulo": "E o que o Código de Defesa do Consumidor diz."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 1",
+   "titulo": "Achar que toda loja é obrigada a trocar",
+   "paragrafos": [
+    "Presente sem defeito, comprado na loja física? A lei não impõe a troca por tamanho ou gosto.",
+    "Mas, se a loja <b>prometeu</b> trocar, tem de cumprir. Pergunte antes e guarde a informação."
+   ],
+   "lei": "CDC, arts. 18 e 30"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 2",
+   "titulo": "Perder os 7 dias da compra on-line",
+   "paragrafos": [
+    "Comprou fora da loja? É possível desistir em <b>7 dias</b>, contados da assinatura ou do recebimento.",
+    "O valor pago deve ser devolvido, de imediato e atualizado."
+   ],
+   "lei": "CDC, art. 49"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 3",
+   "titulo": "Demorar a reclamar do defeito",
+   "paragrafos": [
+    "Defeito fácil de perceber: <b>30 dias</b> para produto não durável e <b>90 dias</b> para durável.",
+    "Defeito oculto: o prazo começa quando ele aparece."
+   ],
+   "lei": "CDC, art. 26"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 4",
+   "titulo": "Esperar o conserto sem prazo",
+   "paragrafos": [
+    "Em regra, o defeito deve ser sanado em até <b>30 dias</b>.",
+    "Depois disso, você escolhe: outro produto, o dinheiro de volta ou abatimento no preço."
+   ],
+   "lei": "CDC, art. 18, § 1º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 5",
+   "titulo": "Não guardar o anúncio",
+   "paragrafos": [
+    "A oferta obriga quem a fez. Se a loja se recusar a cumpri-la, você pode exigir o cumprimento, aceitar um equivalente ou desistir e receber o valor de volta."
+   ],
+   "lei": "CDC, arts. 30 e 35"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Resumo",
+   "titulo": "Guarde antes de embrulhar",
+   "itens": [
+    "Nota fiscal e comprovante de pagamento.",
+    "Print do anúncio, com preço e prazo.",
+    "Política de troca da loja.",
+    "Protocolos de atendimento."
+   ]
+  }
+ ],
+ "legenda": "🎁 O presente não serviu. A loja é obrigada a trocar?\n\nA resposta surpreende muita gente. Arraste para o lado e veja 5 erros comuns nas compras de Natal.\n\nSalve e compartilhe com quem já começou a lista de presentes.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDoConsumidor #ComprasDeNatal #CDC #Consumidor #SãoJoséDosPinhais",
+ "legenda_linkedin": "A loja é obrigada a trocar um presente que não serviu?\n\nSe não há defeito e a compra foi na loja física, a lei não impõe a troca. Mas a promessa de trocar obriga quem a fez (CDC, art. 30).\n\nOutros pontos que geram conflito em dezembro:\nCompra fora do estabelecimento: 7 dias para desistir (art. 49).\nDefeito aparente: 30 dias para reclamar de produto não durável e 90 para durável (art. 26).\nConserto: até 30 dias, em regra; depois, a escolha é do consumidor (art. 18, § 1º).\nOferta precisa vincula o fornecedor (arts. 30 e 35).\n\nVale compartilhar com lojistas e contadores que orientam o comércio: regra de troca clara evita reclamação em janeiro.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDoConsumidor #Varejo #Natal",
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8078-11-setembro-1990-365086-normaatualizada-pl.html"
+ ]
+}

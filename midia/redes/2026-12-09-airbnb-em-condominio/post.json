@@ -1,0 +1,68 @@
+{
+ "area": "Condomínio",
+ "titulo": "Mito ou verdade: aluguel por aplicativo em condomínio",
+ "data_hora": "2026-12-09T12:00:00-03:00",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🏢",
+   "tag": "Mito ou verdade",
+   "titulo": "Aluguel por aplicativo no condomínio",
+   "subtitulo": "O que vale hoje, com o julgamento do STJ adiado."
+  },
+  {
+   "tipo": "mito",
+   "frase": "O STJ já decidiu o assunto de vez.",
+   "paragrafos": [
+    "Em maio, por 5 votos a 4, o STJ decidiu <b>um caso</b> a favor do condomínio.",
+    "A tese para todo o país ainda virá. O julgamento, marcado para 9/12, foi adiado."
+   ],
+   "lei": "STJ, REsp 2.121.055 e Tema 1.443"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "A destinação residencial do prédio importa.",
+   "paragrafos": [
+    "O condômino deve dar à unidade a mesma destinação da edificação.",
+    "Mudar essa destinação exige <b>2/3 dos votos</b> dos condôminos."
+   ],
+   "lei": "Código Civil, arts. 1.336, IV, e 1.351"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "Há processos parados à espera do STJ.",
+   "paragrafos": [
+    "A Segunda Seção suspendeu, em todo o país, os processos que discutem se a cláusula “residencial” basta para impedir esse aluguel."
+   ],
+   "lei": "STJ, Tema Repetitivo 1.443"
+  },
+  {
+   "tipo": "mito",
+   "frase": "O condomínio pode cobrar multa de qualquer valor.",
+   "paragrafos": [
+    "Por uso contrário à destinação, a multa da convenção não passa de <b>5 vezes</b> a contribuição mensal.",
+    "Em conduta antissocial reiterada, pode chegar a 10 vezes."
+   ],
+   "lei": "Código Civil, arts. 1.336, § 2º, e 1.337"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Na prática",
+   "titulo": "Enquanto o STJ não decide",
+   "itens": [
+    "Proprietário: leia a convenção antes de anunciar.",
+    "Condomínio: leve o tema à assembleia.",
+    "Alterar a convenção exige 2/3 dos votos.",
+    "Registre tudo em ata."
+   ]
+  }
+ ],
+ "legenda": "🏢 Alugar o apartamento por aplicativo nas férias: o condomínio pode impedir?\n\nO STJ definiria o tema nesta semana, mas adiou o julgamento. Arraste para o lado e veja o que vale hoje.\n\nSalve e compartilhe com o síndico e no grupo do prédio.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/condominios/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Condomínio #AluguelPorTemporada #Síndico #DireitoImobiliário #SãoJoséDosPinhais",
+ "legenda_linkedin": "O condomínio pode impedir o aluguel de curta temporada por aplicativo?\n\nO STJ definiria a tese nacional em 9 de dezembro (Tema 1.443), mas o julgamento foi adiado, sem nova data.\n\nO cenário de hoje:\nEm maio, a Segunda Seção exigiu, por 5 votos a 4, aprovação de 2/3 dos condôminos (REsp 2.121.055).\nA decisão se apoiou no art. 1.351 do Código Civil, mas não tem o efeito vinculante de um repetitivo.\nOs processos que discutem o Tema 1.443 estão suspensos em todo o país.\nAté lá, a convenção e as atas de assembleia são os documentos centrais.\n\nVale compartilhar com síndicos, administradoras e corretores que lidam com o tema na temporada.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/condominios/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoImobiliário #Condomínio #MercadoImobiliário",
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.pdf",
+  "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17092026-Airbnb-afetacao-de-repetitivo-sobre-locacao-de-curta-temporada-em-condominios-suspende-processos-em-todo-o-pais.aspx",
+  "https://debatejuridico.com.br/airbnb-volta-a-pauta-do-stj-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios/",
+  "https://www.terra.com.br/economia/stj-adia-para-2027-julgamento-sobre-aluguel-de-curta-temporada-via-airbnb,e1a05752fda82eb543e6104722e36814zk1psq2j.html"
+ ]
+}
