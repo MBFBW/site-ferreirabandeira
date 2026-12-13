@@ -1,0 +1,84 @@
+{
+ "area": "Família",
+ "titulo": "Quiz: você sabe o que é união estável?",
+ "data_hora": "2026-12-18T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-18T08:00:00-03:00",
+ "link": "/artigos/uniao-estavel-ou-casamento-diferencas/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "💑",
+   "tag": "Quiz",
+   "titulo": "Você sabe o que é união estável?",
+   "subtitulo": "2 perguntas e 1 bônus. A resposta vem no slide seguinte."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 1",
+   "titulo": "Quanto tempo de relação a lei exige?",
+   "paragrafos": [
+    "<b>A)</b> No mínimo 2 anos.",
+    "<b>B)</b> No mínimo 5 anos.",
+    "<b>C)</b> A lei não fixa prazo mínimo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra C",
+   "paragrafos": [
+    "A lei exige convivência <b>pública, contínua e duradoura</b>, com o objetivo de constituir família.",
+    "Não fixa prazo mínimo nem exige que o casal more na mesma casa."
+   ],
+   "lei": "Código Civil, art. 1.723"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 2",
+   "titulo": "Sem contrato, qual é o regime de bens?",
+   "paragrafos": [
+    "<b>A)</b> Separação total de bens.",
+    "<b>B)</b> Comunhão parcial de bens.",
+    "<b>C)</b> Comunhão universal de bens."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B",
+   "paragrafos": [
+    "Sem contrato escrito entre os companheiros, vale, no que couber, a <b>comunhão parcial</b>.",
+    "Quem quer outro regime precisa de contrato escrito."
+   ],
+   "lei": "Código Civil, art. 1.725"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Bônus",
+   "titulo": "Na herança, a mesma regra do casamento",
+   "paragrafos": [
+    "O STF decidiu que é inconstitucional dar a cônjuges e companheiros regimes sucessórios diferentes.",
+    "Para os dois, vale o art. 1.829 do Código Civil."
+   ],
+   "lei": "STF, Tema 809 de repercussão geral"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Para formalizar",
+   "titulo": "Caminhos previstos",
+   "itens": [
+    "Escritura pública no Cartório de Notas.",
+    "Termo declaratório no Registro Civil.",
+    "Contrato escrito entre o casal.",
+    "Registro no Livro E do Registro Civil."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://legis.senado.leg.br/norma/552282/publicacao/34620807",
+  "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html",
+  "https://tjsc.jus.br/documents/3133632/3200309/REPERCUSS%C3%83O+GERAL+-+DIREITO+CIVIL/6893afa6-3ad1-a6af-28ae-83fa1a929e03"
+ ],
+ "legenda": "💑 Moram juntos, namoram há anos… já é união estável?\n\nFaça o quiz: arraste para o lado, responda antes de ver a resposta e conte nos comentários quantas acertou.\n\nSalve e compartilhe com o seu par.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/artigos/uniao-estavel-ou-casamento-diferencas/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#UniãoEstável #RegimeDeBens #DireitoDeFamília #Casal #SãoJoséDosPinhais",
+ "legenda_linkedin": "União estável exige prazo mínimo? Não, e essa é uma das dúvidas mais frequentes.\n\nO Código Civil exige convivência pública, contínua e duradoura, com objetivo de constituir família (art. 1.723).\nSem contrato escrito, aplica-se, no que couber, a comunhão parcial de bens (art. 1.725).\nNa sucessão, o STF afastou a diferença entre cônjuge e companheiro: vale o art. 1.829 para ambos (Tema 809).\nA formalização pode ser feita por escritura pública ou termo declaratório no Registro Civil, com registro no Livro E (Lei 6.015/1973, art. 94-A).\n\nVale compartilhar com contadores e corretores que atendem casais na compra do primeiro imóvel.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/artigos/uniao-estavel-ou-casamento-diferencas/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #UniãoEstável #PlanejamentoPatrimonial"
+}

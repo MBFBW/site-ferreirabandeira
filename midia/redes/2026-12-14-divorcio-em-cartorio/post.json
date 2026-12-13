@@ -1,0 +1,83 @@
+{
+ "area": "Família",
+ "titulo": "Passo a passo: divórcio em cartório",
+ "data_hora": "2026-12-14T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-14T08:00:00-03:00",
+ "link": "/artigos/divorcio-em-cartorio-como-funciona/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "📝",
+   "tag": "Passo a passo",
+   "titulo": "Divórcio em cartório",
+   "subtitulo": "Quando dá para fazer sem processo e como funciona."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 1",
+   "titulo": "Confirme o acordo",
+   "paragrafos": [
+    "O cartório só faz o divórcio <b>consensual</b>: os dois precisam estar de acordo.",
+    "A escritura traz o que o casal combinou. Sem acordo, o caminho é a Justiça."
+   ],
+   "lei": "CPC, art. 733"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 2",
+   "titulo": "Veja a situação dos filhos",
+   "paragrafos": [
+    "A lei prevê o cartório quando não há nascituro nem filhos incapazes.",
+    "Com filhos menores, a escritura é possível se guarda, visitação e alimentos já foram <b>resolvidos pela Justiça</b>."
+   ],
+   "lei": "CPC, art. 733; Resolução CNJ 35/2007, art. 34, § 2º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 3",
+   "titulo": "Declare sobre gravidez",
+   "paragrafos": [
+    "No ato, o casal declara ao tabelião que a mulher não está grávida ou que não tem conhecimento dessa condição."
+   ],
+   "lei": "Resolução CNJ 35/2007, art. 34, § 1º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 4",
+   "titulo": "Vá com advogado",
+   "paragrafos": [
+    "O tabelião só lavra a escritura se o casal estiver assistido por <b>advogado ou defensor público</b>.",
+    "O nome e a assinatura dele constam do ato."
+   ],
+   "lei": "CPC, art. 733, § 2º; Resolução CNJ 35/2007, art. 8º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo 5",
+   "titulo": "A escritura vale sem juiz",
+   "paragrafos": [
+    "Ela não depende de homologação judicial.",
+    "Serve para qualquer ato de registro e para levantar valores depositados em bancos."
+   ],
+   "lei": "CPC, art. 733, § 1º"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Antes de ir ao cartório",
+   "titulo": "Separe e confira",
+   "itens": [
+    "Certidão de casamento atualizada.",
+    "Documentos dos bens a partilhar.",
+    "Decisão judicial sobre os filhos menores, se houver.",
+    "O acordo por escrito, revisado com calma."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://legis.senado.leg.br/norma/584917/publicacao/34619046",
+  "https://atos.cnj.jus.br/files/original2309432024083066d251371bc21.pdf",
+  "https://www.cnj.jus.br/wp-content/uploads/2016/07/rescnj_35.pdf"
+ ],
+ "legenda": "📝 Divórcio sem processo judicial: quando é possível?\n\nArraste para o lado e veja, em 5 passos, como funciona o divórcio em cartório, inclusive quando há filhos menores.\n\nSalve e compartilhe com quem está passando por isso.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/artigos/divorcio-em-cartorio-como-funciona/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Divórcio #DivórcioEmCartório #DireitoDeFamília #Cartório #SãoJoséDosPinhais",
+ "legenda_linkedin": "Divórcio em cartório com filhos menores: é possível?\n\nSim, desde 2024, com uma condição.\nO CPC prevê a escritura pública quando há consenso e não há nascituro nem filhos incapazes (art. 733).\nA Resolução CNJ 571/2024 alterou a Resolução 35/2007: havendo filhos menores, o divórcio pode ser feito em cartório se guarda, visitação e alimentos já tiverem sido resolvidos judicialmente (art. 34, § 2º).\nA presença de advogado ou defensor público é obrigatória (art. 733, § 2º).\nA escritura dispensa homologação judicial e serve para registros e levantamento de valores em bancos (art. 733, § 1º).\n\nVale compartilhar com psicólogos e mediadores que acompanham famílias nessa fase.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/artigos/divorcio-em-cartorio-como-funciona/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #Divórcio #Cartório #Advocacia"
+}

@@ -1,0 +1,82 @@
+{
+ "area": "Planos de Saúde",
+ "titulo": "Mito ou verdade: cobertura fora do rol da ANS",
+ "data_hora": "2026-12-17T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-17T08:00:00-03:00",
+ "link": "/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🩺",
+   "tag": "Mito ou verdade",
+   "titulo": "O plano pode negar o que está fora do rol da ANS?",
+   "subtitulo": "O que vale depois da decisão do STF."
+  },
+  {
+   "tipo": "mito",
+   "frase": "Fora do rol da ANS, o plano nunca precisa cobrir.",
+   "paragrafos": [
+    "A lei prevê cobertura fora do rol em certas condições.",
+    "Em 2025, o STF confirmou a regra e fixou requisitos que precisam estar <b>todos</b> presentes."
+   ],
+   "lei": "Lei 9.656/1998, art. 10, § 13; STF, ADI 7.265"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "O rol da ANS é a referência básica.",
+   "paragrafos": [
+    "Ele vale para planos contratados a partir de 1º/1/1999 e para os adaptados à lei.",
+    "Por isso, o que está no rol é a base da cobertura obrigatória."
+   ],
+   "lei": "Lei 9.656/1998, art. 10, § 12"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Requisitos do STF",
+   "titulo": "Fora do rol, é preciso haver:",
+   "paragrafos": [
+    "<b>1.</b> Prescrição do médico ou dentista assistente.",
+    "<b>2.</b> Nenhuma negativa expressa da ANS nem análise pendente para incluir no rol.",
+    "<b>3.</b> Nenhuma alternativa adequada já prevista no rol."
+   ],
+   "lei": "STF, ADI 7.265"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Requisitos do STF",
+   "titulo": "E também:",
+   "paragrafos": [
+    "<b>4.</b> Eficácia e segurança comprovadas por evidências científicas de alto nível.",
+    "<b>5.</b> Registro na Anvisa.",
+    "Os cinco requisitos são <b>cumulativos</b>."
+   ],
+   "lei": "STF, ADI 7.265"
+  },
+  {
+   "tipo": "mito",
+   "frase": "Basta o laudo do médico para o juiz mandar cobrir.",
+   "paragrafos": [
+    "O juiz deve verificar se houve pedido prévio ao plano e consultar o NatJus, quando disponível, ou especialistas.",
+    "A decisão não pode se apoiar só no laudo apresentado pela parte."
+   ],
+   "lei": "STF, ADI 7.265"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Na prática",
+   "titulo": "Recebeu uma negativa?",
+   "itens": [
+    "Peça a resposta do plano por escrito.",
+    "Guarde a prescrição e o relatório médico.",
+    "Pergunte ao médico se há alternativa no rol.",
+    "Anote protocolos e datas de cada contato."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9656-3-junho-1998-353439-normaatualizada-pl.html",
+  "https://legis.senado.leg.br/norma/41502636/publicacao/41502647"
+ ],
+ "legenda": "🩺 O plano de saúde negou um tratamento porque \"não está no rol da ANS\"?\n\nArraste para o lado e veja os 3 mitos e verdades e os 5 requisitos que o STF fixou para a cobertura fora do rol.\n\nSalve e compartilhe com quem está enfrentando uma negativa.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PlanoDeSaúde #RolDaANS #DireitoÀSaúde #STF #SãoJoséDosPinhais",
+ "legenda_linkedin": "O rol da ANS é taxativo ou exemplificativo? Depois do STF, a pergunta mudou.\n\nO rol é a referência básica da cobertura (Lei 9.656/1998, art. 10, § 12).\nA Lei 14.454/2022 admitiu a cobertura fora do rol em certas condições (art. 10, § 13).\nNa ADI 7.265 (set/2025), o STF manteve a regra e fixou cinco requisitos cumulativos: prescrição do médico ou dentista assistente; ausência de negativa expressa da ANS ou de proposta de atualização pendente; falta de alternativa adequada no rol; eficácia e segurança comprovadas por evidência científica de alto nível; e registro na Anvisa.\nNa via judicial, o juiz deve verificar o pedido prévio à operadora e consultar o NatJus, quando disponível, sem decidir apenas com base no laudo da parte.\n\nVale compartilhar com médicos, clínicas e corretores de planos que lidam com negativas de cobertura.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoÀSaúde #PlanosDeSaúde #ANS #SaúdeSuplementar"
+}
