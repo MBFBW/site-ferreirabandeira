@@ -163,7 +163,7 @@ SERVICOS = [
  'grupo': 'Família',
  'pai': 'direito-de-familia',
  'titulo': 'Partilha de bens',
- 'seo_titulo': 'Partilha de Bens: advogado em Curitiba e São José dos Pinhais',
+ 'seo_titulo': 'Partilha de Bens no Divórcio: advogado em São José dos Pinhais e Curitiba',
  'descricao': 'Como funciona a divisão de bens na separação, regimes de casamento, imóveis financiados e empresas. Atendimento em Curitiba e São José dos Pinhais com o advogado Maurício Bandeira.',
  'lead': 'Na separação, a divisão do patrimônio segue o regime de bens do casamento ou da união estável. Identificar o que entra na partilha é o primeiro passo para um acordo justo.',
  'corpo': '''
@@ -262,8 +262,8 @@ SERVICOS = [
  'slug': 'direito-imobiliario',
  'grupo': 'Imobiliário',
  'titulo': 'Direito Imobiliário',
- 'seo_titulo': 'Advogado de Direito Imobiliário em Curitiba e São José dos Pinhais',
- 'descricao': 'Compra e venda de imóveis, distrato, locação, despejo, usucapião e regularização. Atendimento em Curitiba e São José dos Pinhais com o advogado Maurício Bandeira, OAB/PR 88.257.',
+ 'seo_titulo': 'Advogado Imobiliário em São José dos Pinhais: locação, despejo e compra e venda',
+ 'descricao': 'Contrato de locação, despejo, cobrança de aluguéis, compra e venda, distrato, usucapião e regularização de imóveis. Atendimento em São José dos Pinhais, Curitiba e online com o advogado Maurício Bandeira, OAB/PR 88.257.',
  'lead': 'Segurança em negócios com imóveis e solução de conflitos sobre posse e propriedade, da análise do contrato à regularização no cartório.',
  'corpo': '''
 <h2>Compra e venda de imóveis</h2>
@@ -291,8 +291,8 @@ SERVICOS = [
  'slug': 'condominios',
  'grupo': 'Condomínios',
  'titulo': 'Direito Condominial',
- 'seo_titulo': 'Advogado Condominial em Curitiba e São José dos Pinhais',
- 'descricao': 'Assessoria a condomínios e condôminos: cobrança de cotas, convenção, assembleias, destituição de síndico, infiltrações e multas. Atendimento em Curitiba, São José dos Pinhais e online.',
+ 'seo_titulo': 'Cobrança de Cotas Condominiais: advogado de condomínio em São José dos Pinhais',
+ 'descricao': 'Cotas de condomínio atrasadas: juros, multa de até 2%, execução e penhora do imóvel. Assessoria a síndicos e condôminos, convenção, assembleias e multas. Atendimento em Curitiba, São José dos Pinhais e online.',
  'lead': 'Assessoria a condomínios e defesa de condôminos, da cobrança das cotas às regras de convivência.',
  'corpo': '''
 <h2>Para condomínios e síndicos</h2>
@@ -309,8 +309,11 @@ SERVICOS = [
 <li>Questionamento de multas e de decisões de assembleia.</li>
 <li>Pedido de destituição de síndico e de prestação de contas.</li>
 </ul>
-<h2>A cobrança de cotas é rápida</h2>
-<p>As cotas condominiais aprovadas em assembleia são título executivo. Por isso, o condomínio pode cobrar diretamente por execução, e o imóvel pode ser penhorado para quitar a dívida, mesmo quando é a residência da família.</p>
+<h2>Cotas condominiais atrasadas: o que diz a lei</h2>
+<p><strong>Encargos do atraso.</strong> O condômino que não paga a contribuição fica sujeito à correção monetária, aos juros previstos na convenção (ou, na falta deles, aos juros legais do art. 406 do Código Civil) e a multa de até 2% sobre o débito (Código Civil, art. 1.336, §1º).</p>
+<p><strong>Cobrança direta por execução.</strong> As contribuições ordinárias ou extraordinárias previstas na convenção ou aprovadas em assembleia, quando documentalmente comprovadas, são título executivo extrajudicial (CPC, art. 784, X). Por isso, o condomínio não precisa de uma ação de conhecimento antes: pode cobrar diretamente por execução.</p>
+<p><strong>O imóvel pode ser penhorado.</strong> A proteção do bem de família não vale para a cobrança de taxas e contribuições devidas em função do próprio imóvel (Lei 8.009/1990, art. 3º, IV). Assim, a unidade pode ser penhorada para pagar as cotas, mesmo quando é a residência da família.</p>
+<p><strong>Limites da cobrança.</strong> O condomínio não pode expor o nome do devedor em murais, elevadores ou grupos. Para quem deve, vale buscar um acordo antes do avanço da execução; para o condomínio, agir cedo evita que a dívida cresça e pese sobre os demais moradores.</p>
 <p class="base-legal">Base legal: arts. 1.331 a 1.358 do Código Civil; art. 784, X, do Código de Processo Civil; art. 3º, IV, da Lei 8.009/1990.</p>
 ''',
  'faq': [
@@ -390,7 +393,7 @@ SERVICOS = [
  'slug': 'advogado-sao-jose-dos-pinhais',
  'grupo': 'Atendimento',
  'titulo': 'Advogado em São José dos Pinhais',
- 'seo_titulo': 'Advogado em São José dos Pinhais: família, imóveis e condomínios',
+ 'seo_titulo': 'Advogado em São José dos Pinhais: família, partilha, condomínios e locação',
  'descricao': 'Escritório de advocacia em São José dos Pinhais com atuação em Direito de Família, Direito Imobiliário, Condomínios e Execuções. Atendimento pessoal com Maurício Bandeira, OAB/PR 88.257. Atendimento em Curitiba, São José dos Pinhais e online.',
  'lead': 'O escritório fica em São José dos Pinhais e atende online, sem necessidade de hora marcada, ou presencialmente, com agendamento. Cada caso é conduzido pessoalmente pelo advogado, do primeiro contato à última decisão.',
  'corpo': '''

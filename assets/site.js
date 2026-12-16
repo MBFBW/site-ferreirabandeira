@@ -2,7 +2,7 @@
 (function(){
   var WA='5541988107330', MAIL='mbandeira.adv@gmail.com';
   var waMsg='Olá, Dr. Maurício. Vim pelo site e gostaria de agendar um atendimento.';
-  document.querySelectorAll('.wa-link').forEach(function(a){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(waMsg)});
+  /* o texto pronto de cada link do WhatsApp é definido no fim do arquivo, conforme a página */
 
   /* cena noturna do hero: céu, horizonte iluminado e silhuetas de edifícios */
   var cv=document.getElementById('cena'), cx=cv&&cv.getContext('2d');
@@ -210,4 +210,20 @@
     window.addEventListener('scroll',function s(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.45){window.removeEventListener('scroll',s);setTimeout(mostrar,800);}},{passive:true});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar();
+})();
+
+/* ===== Mensagem pronta no WhatsApp, conforme a página ===== */
+(function(){
+  function texto(a){
+    var h1=document.querySelector('h1'), t=(h1&&h1.textContent||'').replace(/\s+/g,' ').trim();
+    if(location.pathname==='/'||!t) return 'Olá, Dr. Maurício! Vim pelo site e gostaria de tirar uma dúvida.';
+    if(/^\/artigos\/./.test(location.pathname)) return 'Olá, Dr. Maurício! Li no site o artigo "'+t+'" e gostaria de tirar uma dúvida.';
+    return 'Olá, Dr. Maurício! Vi no site a página "'+t+'" e gostaria de tirar uma dúvida.';
+  }
+  function aplicar(){
+    document.querySelectorAll('a[href^="https://wa.me/5541988107330"]').forEach(function(a){
+      a.href='https://wa.me/5541988107330?text='+encodeURIComponent(texto(a));
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',aplicar);else aplicar();
 })();

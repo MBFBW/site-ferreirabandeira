@@ -464,3 +464,18 @@ a.selo-m:hover{transform:translateY(-3px)}
 .av-bt:hover{background:var(--navy-2)}
 @media (max-width:599px){.av{left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:calc(100vw - 92px);padding:12px 14px}.av b{font-size:15.5px}.av p{display:none}}
 @media (prefers-reduced-motion:reduce){.av{transition:none}}
+
+/* ===== Quadro de contato no fim das páginas e artigos ===== */
+.cta-box{margin:34px 0 8px;padding:24px 26px;border-radius:14px;background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr auto;gap:18px 28px;align-items:center;border-left:5px solid var(--orange)}
+.cta-box b{display:block;font-family:var(--display);font-size:21px;line-height:1.3;color:#fff}
+.cta-box p{margin:6px 0 0;color:#C9D3E3;font-size:15px;line-height:1.55;max-width:52ch}
+.cta-acoes{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.cta-acoes .btn{white-space:nowrap}
+.cta-box .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-box .btn-ghost:hover{background:rgba(255,255,255,.1)}
+@media (max-width:819px){.cta-box{grid-template-columns:1fr;padding:20px}.cta-acoes{justify-content:flex-start}.cta-acoes .btn{flex:1 1 auto;justify-content:center}}
+.cta-dica{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+/* Botão "Ligar" flutuante: só no celular */
+.call-float{display:none}
+@media (max-width:819px){.call-float{position:fixed;right:calc(24px + env(safe-area-inset-right,0px));bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:45;width:50px;height:50px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);border:2px solid var(--orange)}.call-float svg{width:22px;height:22px}}
+.cta-box .btn-wa{color:#fff;background:#1F8A4C}.cta-box .btn-wa:hover{background:#25A35A}
