@@ -1,0 +1,70 @@
+{
+ "area": "Família",
+ "titulo": "Mito ou verdade: pensão alimentícia",
+ "data_hora": "2026-12-28T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-28T08:00:00-03:00",
+ "link": "/artigos/pensao-alimenticia-ate-quando-e-atraso/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "❓",
+   "tag": "Mito ou verdade",
+   "titulo": "4 frases que todo mundo já ouviu sobre pensão",
+   "subtitulo": "Quais são mito e quais são verdade? A resposta está em cada slide."
+  },
+  {
+   "tipo": "mito",
+   "frase": "Fez 18 anos, a pensão acaba sozinha.",
+   "paragrafos": [
+    "O cancelamento da pensão do filho que atingiu a maioridade depende de <b>decisão judicial</b>, com direito de o filho se manifestar.",
+    "Pode ser pedido nos próprios autos da pensão."
+   ],
+   "lei": "STJ, Súmula 358"
+  },
+  {
+   "tipo": "mito",
+   "frase": "Perdi o emprego, então posso parar de pagar.",
+   "paragrafos": [
+    "Se a situação financeira mudou, o caminho é pedir ao juiz a <b>revisão</b> do valor.",
+    "Parar por conta própria gera dívida, que continua sendo cobrada."
+   ],
+   "lei": "Código Civil, art. 1.699"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "Os avós podem ser chamados a ajudar.",
+   "paragrafos": [
+    "A obrigação se estende aos ascendentes. Se os pais não puderem arcar com tudo, parentes do grau seguinte podem ser chamados a <b>complementar</b>.",
+    "Não é automático: depende de pedido e de prova."
+   ],
+   "lei": "Código Civil, arts. 1.696 e 1.698"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "Atraso de pensão pode levar à prisão civil.",
+   "paragrafos": [
+    "Pelo rito da prisão, cobram-se as <b>3 prestações anteriores</b> ao pedido e as que vencerem no processo.",
+    "Sem pagamento nem justificativa aceita, a prisão pode ser de 1 a 3 meses."
+   ],
+   "lei": "CPC, art. 528, §§ 3º e 7º"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Resumo",
+   "titulo": "Na pensão, nada muda sozinho",
+   "itens": [
+    "Maioridade: o fim depende de decisão judicial.",
+    "Renda mudou: o caminho é pedir revisão.",
+    "Pais sem condições: avós podem complementar.",
+    "Atraso: há cobrança com risco de prisão."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=SUMULA+INPATH%28TIPO%29+AND+358+INPATH%28NUM%29&operador=AND&ordenacao=-%40NUM&p=false",
+  "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html"
+ ],
+ "legenda": "❓ \"Fez 18 anos, acabou a pensão.\" Mito ou verdade?\n\nArraste para o lado e confira 4 frases que todo mundo já ouviu sobre pensão alimentícia, com a resposta e a base legal de cada uma.\n\nSalve e compartilhe com quem paga ou recebe pensão.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/artigos/pensao-alimenticia-ate-quando-e-atraso/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PensãoAlimentícia #DireitoDeFamília #Alimentos #FamíliaEDireito #SãoJoséDosPinhais",
+ "legenda_linkedin": "\"Fez 18 anos, a pensão acaba sozinha.\" Esse é um dos erros mais comuns sobre pensão alimentícia.\n\nO cancelamento depende de decisão judicial, com contraditório, ainda que nos próprios autos (STJ, Súmula 358).\nQuem perdeu renda deve pedir revisão ao juiz; parar de pagar por conta própria gera dívida (Código Civil, art. 1.699).\nOs avós podem ser chamados a complementar quando os pais não conseguem arcar com tudo (Código Civil, arts. 1.696 e 1.698).\nNo rito da prisão, cobram-se as 3 prestações anteriores ao pedido e as que vencerem no processo; a prisão civil pode ser de 1 a 3 meses (CPC, art. 528, §§ 3º e 7º).\n\nVale compartilhar com psicólogos, contadores e colegas que atendem famílias nessa situação.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/artigos/pensao-alimenticia-ate-quando-e-atraso/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #PensãoAlimentícia #Alimentos"
+}

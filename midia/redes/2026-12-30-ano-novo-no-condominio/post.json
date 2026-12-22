@@ -1,0 +1,63 @@
+{
+ "area": "Condomínios",
+ "titulo": "Perguntas que recebo: Ano-Novo no condomínio",
+ "data_hora": "2026-12-30T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-30T08:00:00-03:00",
+ "link": "/condominios/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🎆",
+   "tag": "Perguntas que recebo",
+   "titulo": "Festa de Ano-Novo no condomínio: pode tudo?",
+   "subtitulo": "3 dúvidas frequentes de moradores e síndicos."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 1",
+   "titulo": "Antes das 22h, posso fazer barulho à vontade?",
+   "paragrafos": [
+    "Não é bem assim. O Código Civil proíbe usar a unidade de forma prejudicial ao <b>sossego</b>, à salubridade e à segurança dos vizinhos, sem fixar horário.",
+    "Horários e regras de festas costumam estar na convenção e no regimento interno."
+   ],
+   "lei": "Código Civil, art. 1.336, IV"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 2",
+   "titulo": "O condomínio pode multar quem exagerar?",
+   "paragrafos": [
+    "Sim. A multa prevista na convenção pode chegar a <b>5 vezes</b> a contribuição mensal.",
+    "Se o descumprimento for reiterado, a assembleia pode aplicar até 5 vezes; no comportamento antissocial reiterado, até <b>10 vezes</b>."
+   ],
+   "lei": "Código Civil, arts. 1.336, § 2º, e 1.337"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 3",
+   "titulo": "Quem está com a taxa atrasada pode usar o salão?",
+   "paragrafos": [
+    "Pode. O STJ decidiu que o condomínio não pode proibir o uso das áreas comuns, como salão de festas e piscina, por causa da dívida.",
+    "A cobrança deve seguir os meios previstos em lei."
+   ],
+   "lei": "Código Civil, art. 1.335, II · STJ, REsp 1.699.022"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Para virar o ano em paz",
+   "titulo": "Antes da festa, vale",
+   "itens": [
+    "Ler a convenção e o regimento interno.",
+    "Reservar o salão conforme as regras do prédio.",
+    "Avisar os vizinhos e combinar o horário.",
+    "Lembrar: o sossego vale a qualquer hora."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2019/Temas-sobre-mercado-imobiliario-e-condominios-marcam-ano-de-julgamentos-no-direito-privado.aspx"
+ ],
+ "legenda": "🎆 Vai ter festa de Ano-Novo no prédio?\n\nArraste para o lado e veja 3 perguntas que moradores e síndicos sempre fazem nesta época: barulho antes das 22h, multa para quem exagera e uso do salão por quem está com a taxa atrasada.\n\nSalve e compartilhe no grupo do condomínio.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/condominios/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Condomínio #AnoNovo #Síndico #DireitoCondominial #SãoJoséDosPinhais",
+ "legenda_linkedin": "\"Antes das 22h, pode fazer barulho à vontade.\" Nos condomínios, essa crença aparece todo fim de ano.\n\nO Código Civil proíbe o uso da unidade de forma prejudicial ao sossego, à salubridade e à segurança, sem fixar horário (art. 1.336, IV).\nA multa prevista na convenção pode chegar a 5 vezes a contribuição mensal (art. 1.336, § 2º); no comportamento antissocial reiterado, a assembleia pode aplicar até 10 vezes (art. 1.337, parágrafo único).\nO condômino em atraso não pode ser impedido de usar as áreas comuns: a cobrança segue os meios legais (STJ, REsp 1.699.022).\n\nVale compartilhar com síndicos e administradoras que vão organizar o réveillon do prédio.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/condominios/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoCondominial #Condomínio #Síndico"
+}

@@ -1,0 +1,73 @@
+{
+ "area": "Família",
+ "titulo": "Erros comuns no inventário",
+ "data_hora": "2027-01-01T12:00:00-03:00",
+ "data_hora_linkedin": "2027-01-01T08:00:00-03:00",
+ "link": "/artigos/inventario-em-cartorio-quando-pode/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "📜",
+   "tag": "Erros comuns",
+   "titulo": "4 erros comuns depois da perda de um familiar",
+   "subtitulo": "Começar o ano em dia com o inventário evita dor de cabeça."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 1",
+   "titulo": "Deixar o inventário para depois",
+   "paragrafos": [
+    "A lei manda abrir o inventário em até <b>2 meses</b> do falecimento e concluí-lo nos <b>12 meses</b> seguintes, prazos que o juiz pode prorrogar.",
+    "Sem inventário, imóveis e veículos não podem ser transferidos para os herdeiros."
+   ],
+   "lei": "CPC, art. 611"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 2",
+   "titulo": "Achar que só dá para fazer na Justiça",
+   "paragrafos": [
+    "Se todos os herdeiros forem capazes e estiverem de acordo, o inventário pode ser feito em <b>cartório</b>, por escritura pública.",
+    "Com herdeiro menor ou testamento, há requisitos próprios."
+   ],
+   "lei": "CPC, art. 610, § 1º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 3",
+   "titulo": "Vender um bem antes da partilha",
+   "paragrafos": [
+    "No inventário judicial, o inventariante só pode vender bens do falecido com <b>autorização do juiz</b>, ouvidos os interessados.",
+    "Até a partilha, os bens não estão em nome dos herdeiros."
+   ],
+   "lei": "CPC, art. 619, I"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Erro 4",
+   "titulo": "Ter medo de herdar as dívidas",
+   "paragrafos": [
+    "O herdeiro não responde por dívidas que ultrapassem o valor da herança.",
+    "As dívidas são pagas com os bens deixados, e o inventário mostra até onde vão."
+   ],
+   "lei": "Código Civil, art. 1.792"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Para começar",
+   "titulo": "Separe os documentos",
+   "itens": [
+    "Certidão de óbito.",
+    "Documentos dos herdeiros e do cônjuge.",
+    "Matrículas dos imóveis e documentos dos veículos.",
+    "Extratos de contas e aplicações."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+  "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+ ],
+ "legenda": "📜 Ano novo, pendências antigas: o inventário da família ainda não foi aberto?\n\nArraste para o lado e veja 4 erros comuns depois da perda de um familiar, com a base legal de cada um.\n\nSalve e compartilhe com quem está passando por isso.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/artigos/inventario-em-cartorio-quando-pode/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Inventário #Herança #DireitoDeFamília #Sucessões #SãoJoséDosPinhais",
+ "legenda_linkedin": "Inventário tem prazo? Tem, e esse é um dos pontos mais esquecidos pelas famílias.\n\nO inventário deve ser aberto em até 2 meses do falecimento e concluído nos 12 meses seguintes, com possibilidade de prorrogação pelo juiz (CPC, art. 611).\nCom herdeiros capazes e de acordo, pode ser feito em cartório, por escritura pública (CPC, art. 610, § 1º).\nNo inventário judicial, a venda de bens depende de autorização do juiz (CPC, art. 619, I).\nO herdeiro não responde por dívidas superiores às forças da herança (Código Civil, art. 1.792).\n\nVale compartilhar com contadores e corretores que atendem famílias com imóveis a regularizar.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/artigos/inventario-em-cartorio-quando-pode/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Inventário #Sucessões #DireitoDeFamília"
+}

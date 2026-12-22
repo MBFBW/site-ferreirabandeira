@@ -1,0 +1,82 @@
+{
+ "area": "Execuções",
+ "titulo": "Quiz: pode ou não pode ser penhorado?",
+ "data_hora": "2026-12-31T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-31T08:00:00-03:00",
+ "link": "/execucoes/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "⚖️",
+   "tag": "Quiz",
+   "titulo": "Pode ou não pode ser penhorado?",
+   "subtitulo": "3 perguntas. A resposta vem no slide seguinte."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 1",
+   "titulo": "R$ 20 mil na poupança podem ser penhorados?",
+   "paragrafos": [
+    "<b>A)</b> Sim, qualquer valor.",
+    "<b>B)</b> Em regra, não: a lei protege até 40 salários mínimos.",
+    "<b>C)</b> Só se for a única conta."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B",
+   "paragrafos": [
+    "A quantia em caderneta de poupança é impenhorável até <b>40 salários mínimos</b>.",
+    "A proteção não vale para cobrança de pensão alimentícia."
+   ],
+   "lei": "CPC, art. 833, X, e § 2º"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 2",
+   "titulo": "A casa onde a família mora pode ir a leilão por dívida de condomínio?",
+   "paragrafos": [
+    "<b>A)</b> Sim, é uma das exceções.",
+    "<b>B)</b> Nunca, por ser bem de família."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra A",
+   "paragrafos": [
+    "O imóvel residencial da família é, em regra, impenhorável.",
+    "Mas a proteção não vale para impostos, taxas e <b>contribuições devidas em função do próprio imóvel</b>, como o condomínio, nem para a pensão alimentícia."
+   ],
+   "lei": "Lei 8.009/1990, art. 3º, III e IV"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 3 · Resposta",
+   "titulo": "E as ferramentas de trabalho?",
+   "paragrafos": [
+    "São impenhoráveis os livros, máquinas, ferramentas e instrumentos <b>necessários ou úteis à profissão</b> de quem é cobrado.",
+    "Salários também são protegidos, em regra, com exceções previstas em lei."
+   ],
+   "lei": "CPC, art. 833, IV e V"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Recebeu uma cobrança?",
+   "titulo": "Fique atento",
+   "itens": [
+    "Valor bloqueado: confira se é impenhorável.",
+    "O pedido de desbloqueio tem prazo curto.",
+    "Citação em execução: prazo de 3 dias para pagar.",
+    "Guarde extratos e documentos."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html",
+  "https://www.planalto.gov.br/ccivil_03/leis/l8009.htm"
+ ],
+ "legenda": "⚖️ Dívida no fim do ano: o que a lei protege da penhora?\n\nFaça o quiz: arraste para o lado, responda antes de ver a resposta e conte nos comentários quantas acertou.\n\nSalve e compartilhe com quem está renegociando dívidas.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/execucoes/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Penhora #Dívidas #BemDeFamília #Execução #SãoJoséDosPinhais",
+ "legenda_linkedin": "Teve valor bloqueado na conta? A primeira pergunta é se aquele valor podia ser penhorado.\n\nA poupança é impenhorável até 40 salários mínimos, salvo para pensão alimentícia (CPC, art. 833, X, e § 2º).\nSalários e as ferramentas necessárias ou úteis à profissão também são protegidos, em regra (CPC, art. 833, IV e V).\nO imóvel residencial da família é bem de família, mas responde por dívidas do próprio imóvel, como o condomínio, e por pensão alimentícia (Lei 8.009/1990, art. 3º, III e IV).\n\nVale compartilhar com contadores e síndicos que acompanham cobranças e renegociações.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/execucoes/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Execução #Penhora #BemDeFamília"
+}

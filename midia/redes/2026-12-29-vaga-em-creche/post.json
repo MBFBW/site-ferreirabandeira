@@ -1,0 +1,76 @@
+{
+ "area": "Família",
+ "titulo": "Você sabia? Vaga em creche é direito da criança",
+ "data_hora": "2026-12-29T12:00:00-03:00",
+ "data_hora_linkedin": "2026-12-29T08:00:00-03:00",
+ "link": "/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🧸",
+   "tag": "Você sabia?",
+   "titulo": "Vaga em creche é direito da criança",
+   "subtitulo": "O que diz a lei e como pedir a vaga para 2027."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Você sabia?",
+   "titulo": "É dever do Estado oferecer creche e pré-escola",
+   "paragrafos": [
+    "A Constituição garante educação infantil, em <b>creche e pré-escola</b>, às crianças de até 5 anos.",
+    "O Estatuto da Criança e do Adolescente repete a regra: atendimento em creche e pré-escola de zero a cinco anos."
+   ],
+   "lei": "Constituição, art. 208, IV · ECA, art. 54, IV"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Você sabia?",
+   "titulo": "O STF já decidiu: o poder público deve garantir a vaga",
+   "paragrafos": [
+    "Em 2022, com repercussão geral, o Supremo reconheceu a <b>obrigação do poder público</b> de garantir vagas em creches e pré-escolas para crianças de até 5 anos.",
+    "A decisão vale para todos os processos sobre o tema."
+   ],
+   "lei": "STF, RE 1.008.166 (Tema 548)"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Você sabia?",
+   "titulo": "Dos 4 aos 5 anos, a matrícula é obrigatória",
+   "paragrafos": [
+    "A educação básica é obrigatória e gratuita dos <b>4 aos 17 anos</b>. Em novembro de 2026, o ECA foi atualizado com essa mesma faixa.",
+    "A partir dos 4 anos, a criança tem direito à vaga na escola pública de educação infantil <b>mais próxima de casa</b>."
+   ],
+   "lei": "Constituição, art. 208, I · Lei 15.555/2026 · LDB, art. 4º, X"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Passo a passo",
+   "titulo": "Como pedir a vaga",
+   "paragrafos": [
+    "<b>1.</b> Faça a inscrição na Secretaria Municipal de Educação, no prazo do município.",
+    "<b>2.</b> Guarde o comprovante ou o número do protocolo.",
+    "<b>3.</b> Sem vaga, peça a resposta por escrito. A família pode procurar o Conselho Tutelar, a Defensoria Pública, o Ministério Público ou um advogado."
+   ]
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Resumo",
+   "titulo": "Creche: o que guardar",
+   "itens": [
+    "Creche e pré-escola até 5 anos: dever do Estado.",
+    "Dos 4 aos 17 anos: matrícula obrigatória.",
+    "Inscrição: guarde o protocolo.",
+    "Negativa: peça a resposta por escrito."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15555.htm",
+  "https://www.planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
+  "https://noticias.stf.jus.br/postsnoticias/mes-da-mulher-poder-publico-deve-garantir-matriculas-para-criancas-em-creches-e-pre-escolas/"
+ ],
+ "legenda": "🧸 Ainda sem vaga na creche para 2027?\n\nArraste para o lado e veja o que diz a Constituição, o que o STF decidiu e o passo a passo para pedir a vaga.\n\nSalve e compartilhe com mães e pais de crianças pequenas.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#VagaEmCreche #EducaçãoInfantil #DireitoDaCriança #ECA #SãoJoséDosPinhais",
+ "legenda_linkedin": "Vaga em creche é favor do município? Não: é direito da criança e dever do poder público.\n\nA Constituição garante educação infantil, em creche e pré-escola, às crianças de até 5 anos (art. 208, IV); o ECA repete a regra (art. 54, IV).\nEm 2022, com repercussão geral, o STF reconheceu a obrigação do poder público de garantir essas vagas (RE 1.008.166, Tema 548).\nDos 4 aos 17 anos, a educação básica é obrigatória e gratuita (Constituição, art. 208, I); em novembro de 2026, a Lei 15.555 atualizou o ECA nesse ponto.\nA partir dos 4 anos, há direito à vaga na escola pública de educação infantil mais próxima de casa (LDB, art. 4º, X).\n\nVale compartilhar com psicólogos, pediatras e profissionais de RH que orientam famílias na volta ao trabalho.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDaCriança #EducaçãoInfantil #ECA"
+}
