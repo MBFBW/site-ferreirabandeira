@@ -1,0 +1,58 @@
+{
+ "area": "Consumidor",
+ "titulo": "Mito ou verdade: cobrança indevida",
+ "data_hora": "2027-01-07T12:00:00-03:00",
+ "data_hora_linkedin": "2027-01-07T08:00:00-03:00",
+ "link": "/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "🧾",
+   "tag": "Mito ou verdade",
+   "titulo": "Cobrança indevida: o que diz o Código do Consumidor",
+   "subtitulo": "Faturas de janeiro chegando? Confira antes de pagar."
+  },
+  {
+   "tipo": "mito",
+   "frase": "Paguei a mais. Só tenho direito ao que paguei.",
+   "paragrafos": [
+    "Quem é cobrado em quantia indevida tem direito à devolução do <b>dobro</b> do que pagou em excesso, com correção e juros.",
+    "A exceção é o engano justificável."
+   ],
+   "lei": "CDC, art. 42, parágrafo único"
+  },
+  {
+   "tipo": "verdade",
+   "frase": "Produto ou serviço que eu não pedi não precisa ser pago.",
+   "paragrafos": [
+    "É proibido enviar produto ou prestar serviço <b>sem solicitação prévia</b>.",
+    "O que chegar assim equivale a <b>amostra grátis</b>, sem obrigação de pagamento."
+   ],
+   "lei": "CDC, art. 39, III e parágrafo único"
+  },
+  {
+   "tipo": "mito",
+   "frase": "Quem está devendo pode ser exposto e pressionado.",
+   "paragrafos": [
+    "Na cobrança, o consumidor inadimplente <b>não pode ser exposto a ridículo</b> nem submetido a constrangimento ou ameaça.",
+    "Cobrar é direito do credor; humilhar, não."
+   ],
+   "lei": "CDC, art. 42"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Recebeu cobrança errada?",
+   "titulo": "O que guardar",
+   "itens": [
+    "Fatura, boleto e comprovante de pagamento.",
+    "Protocolos de atendimento e prints das conversas.",
+    "Contrato ou oferta que mostre o valor certo."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/L8078compilado.htm"
+ ],
+ "legenda": "🧾 Pagou uma cobrança que não devia? Você pode ter direito a receber o dobro.\n\nArraste para o lado e veja 3 mitos e verdades sobre cobrança indevida, com a base legal no Código de Defesa do Consumidor.\n\nSalve e compartilhe com quem vive reclamando da fatura.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDoConsumidor #CobrançaIndevida #CDC #Consumidor #SãoJoséDosPinhais",
+ "legenda_linkedin": "Cobrança indevida paga gera direito à devolução em dobro? Pelo CDC, em regra, sim.\n\nQuem paga quantia indevida tem direito à repetição do indébito por valor igual ao dobro do que pagou em excesso, com correção e juros, salvo engano justificável (CDC, art. 42, parágrafo único).\nProduto ou serviço enviado sem solicitação equipara-se a amostra grátis (art. 39, III e parágrafo único).\nNa cobrança, o consumidor não pode ser exposto a ridículo nem a constrangimento ou ameaça (art. 42).\n\nVale compartilhar com contadores e gestores que revisam faturas e contratos de clientes.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDoConsumidor #CDC #CobrançaIndevida"
+}

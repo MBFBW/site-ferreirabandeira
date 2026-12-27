@@ -1,0 +1,202 @@
+{
+ "semana": "2027-01-04 a 2027-01-10",
+ "dicas": [
+  {
+   "titulo": "Mensalidade atrasada e documentos escolares",
+   "arquivo": "dica-1-ter.jpg",
+   "data_hora": "2027-01-05T18:00:00-03:00",
+   "area": "Consumidor",
+   "slides": [
+    {
+     "tipo": "verdade",
+     "frase": "A escola não pode reter documentos por mensalidade atrasada.",
+     "paragrafos": [
+      "A lei proíbe suspender provas, <b>reter documentos escolares</b> ou aplicar penalidades pedagógicas por inadimplência.",
+      "Os documentos de <b>transferência</b> devem ser entregues a qualquer tempo, mesmo com débito ou cobrança judicial."
+     ],
+     "lei": "Lei 9.870/1999, art. 6º, caput e § 2º"
+    }
+   ],
+   "legenda": "🎒 Vai trocar o filho de escola em 2027 e ficou mensalidade em aberto?\n\nVeja na imagem o que a lei diz sobre a entrega do histórico e dos documentos de transferência.\n\nSalve e compartilhe com quem está fazendo matrícula.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#VoltaÀsAulas #Matrícula #DireitoDoConsumidor #Escola #SãoJoséDosPinhais",
+   "fontes": [
+    "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9870-23-novembro-1999-369698-normaatualizada-pl.html"
+   ]
+  },
+  {
+   "titulo": "Multa por atraso no condomínio",
+   "arquivo": "dica-2-sab.jpg",
+   "data_hora": "2027-01-09T10:00:00-03:00",
+   "area": "Condomínio",
+   "slides": [
+    {
+     "tipo": "verdade",
+     "frase": "A multa por atraso da taxa de condomínio é de no máximo 2%.",
+     "paragrafos": [
+      "Quem atrasa a contribuição fica sujeito a correção, juros e <b>multa de até 2%</b> sobre o débito.",
+      "Os juros são os da convenção ou, se ela não previr, os do art. 406 do Código Civil."
+     ],
+     "lei": "Código Civil, art. 1.336, § 1º"
+    }
+   ],
+   "legenda": "🏢 Atrasou o boleto do condomínio? Veja quanto pode ser cobrado de multa.\n\nNa imagem, a regra do Código Civil sobre multa e juros da taxa condominial.\n\nSalve e compartilhe no grupo do prédio.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/condominios/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#Condomínio #Síndico #TaxaCondominial #DireitoCondominial #SãoJoséDosPinhais",
+   "fontes": [
+    "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "dia": "Segunda 04/01",
+   "arquivo": "story-1-seg.jpg",
+   "figurinha": "Link: “Ler o artigo”",
+   "link": "https://ferreirabandeira.adv.br/artigos/alienacao-parental-o-que-e-e-o-que-fazer/?utm_source=instagram&utm_medium=story",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Novo post",
+     "titulo": "Esconder o boletim do outro genitor é alienação parental?",
+     "paragrafos": [
+      "A lei cita essa e outras atitudes como exemplos.",
+      "Veja no post de hoje e leia o artigo no link 👇"
+     ],
+     "lei": "Lei 12.318/2010, art. 2º"
+    }
+   ]
+  },
+  {
+   "dia": "Terça 05/01",
+   "arquivo": "story-2-ter.jpg",
+   "figurinha": "Quiz: “Com mensalidade atrasada, a escola pode segurar os documentos de transferência?” — Pode / Não pode (correta: Não pode)",
+   "link": "",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Quiz",
+     "titulo": "Mensalidade atrasada: a escola pode segurar a transferência?",
+     "paragrafos": [
+      "Responda abaixo 👇",
+      "A resposta sai no post das 18h."
+     ],
+     "lei": ""
+    }
+   ]
+  },
+  {
+   "dia": "Quarta 06/01",
+   "arquivo": "story-3-qua.jpg",
+   "figurinha": "Link: “Saiba mais”",
+   "link": "https://ferreirabandeira.adv.br/direito-imobiliario/?utm_source=instagram&utm_medium=story",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Novo post",
+     "titulo": "IPTU atrasado: quem paga?",
+     "paragrafos": [
+      "Inquilino, proprietário ou quem acabou de comprar? Veja as respostas no post de hoje.",
+      "Mais sobre direito imobiliário no link 👇"
+     ],
+     "lei": "Lei 8.245/1991, art. 22, VIII; CTN, art. 130"
+    }
+   ]
+  },
+  {
+   "dia": "Quinta 07/01",
+   "arquivo": "story-4-qui.jpg",
+   "figurinha": "Link: “Saiba mais”",
+   "link": "https://ferreirabandeira.adv.br/?utm_source=instagram&utm_medium=story",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Novo post",
+     "titulo": "Pagou cobrança indevida? Pode receber o dobro",
+     "paragrafos": [
+      "Veja os mitos e verdades no post de hoje. E, às 18h, tem vídeo novo 🎥",
+      "Mais conteúdos no link 👇"
+     ],
+     "lei": "CDC, art. 42, parágrafo único"
+    }
+   ]
+  },
+  {
+   "dia": "Sexta 08/01",
+   "arquivo": "story-5-sex.jpg",
+   "figurinha": "Link: “Saiba mais”",
+   "link": "https://ferreirabandeira.adv.br/partilha-de-bens/?utm_source=instagram&utm_medium=story",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Novo post",
+     "titulo": "Herança entra na partilha do divórcio?",
+     "paragrafos": [
+      "Faça o quiz no post de hoje e conte quantas acertou.",
+      "Mais sobre partilha de bens no link 👇"
+     ],
+     "lei": "Código Civil, arts. 1.659 e 1.660"
+    }
+   ]
+  },
+  {
+   "dia": "Sábado 09/01",
+   "arquivo": "story-6-sab.jpg",
+   "figurinha": "Enquete: “A convenção pode fixar multa de 10% pelo atraso do condomínio?” — Pode / Não pode (correta: Não pode; o limite é 2%)",
+   "link": "",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Enquete",
+     "titulo": "Multa de 10% pelo atraso do condomínio: pode?",
+     "paragrafos": [
+      "Vote abaixo 👇",
+      "A resposta está no post de hoje."
+     ],
+     "lei": ""
+    }
+   ]
+  },
+  {
+   "dia": "Domingo 10/01",
+   "arquivo": "story-7-dom.jpg",
+   "figurinha": "Caixa de perguntas: “Qual é a sua dúvida?”",
+   "link": "",
+   "slides": [
+    {
+     "tipo": "texto",
+     "tag": "Pergunta da semana",
+     "titulo": "Qual tema jurídico você quer ver por aqui em janeiro?",
+     "paragrafos": [
+      "Escreva na caixinha 👇",
+      "As respostas são gerais e informativas. Não envie dados pessoais."
+     ],
+     "lei": ""
+    }
+   ]
+  }
+ ],
+ "reel": {
+  "data_hora": "2027-01-07T18:00:00-03:00",
+  "titulo": "Plano de saúde tem prazo para marcar consulta?",
+  "fala": "O plano de saúde não pode deixar você esperando meses por uma consulta.\n\nA ANS fixa prazos máximos.\n\nConsulta com clínico geral, pediatra, ginecologista ou cirurgião geral: até sete dias úteis.\nNas demais especialidades: até catorze dias úteis.\nUrgência e emergência: atendimento imediato.\n\nNão conseguiu horário na rede?\nLigue para a operadora e peça uma alternativa.\nAnote o número do protocolo e a data.\n\nA operadora deve indicar outro profissional, mesmo fora da rede.\nSe você tiver de pagar porque ela não garantiu o atendimento, o reembolso é integral, em até trinta dias.\n\nE se nada disso acontecer, registre reclamação na ANS com o protocolo.\n\nFicou com dúvida? Comente ou envie uma mensagem.",
+  "texto_na_tela": [
+   "0–3 s: Plano de saúde tem prazo para marcar consulta? ⏱️",
+   "Consulta básica: até 7 dias úteis",
+   "Demais especialidades: até 14 dias úteis",
+   "Urgência e emergência: imediato",
+   "Sem horário? Peça alternativa e anote o protocolo",
+   "Reembolso integral em até 30 dias, se você tiver de pagar",
+   "Reclamação: ANS (gov.br/ans)",
+   "Maurício Bandeira · OAB/PR 88.257"
+  ],
+  "dicas_gravacao": "Celular na vertical, na altura dos olhos, luz de frente. Comece já pela frase de impacto, sem cumprimentos. Pode gravar em 2 ou 3 trechos e juntar no próprio Instagram. Duração estimada: 40 segundos.",
+  "legenda": "⏱️ Esperando há semanas por uma consulta no plano de saúde? Existe prazo máximo.\n\nVeja em menos de um minuto os prazos da ANS e o que fazer se o plano não cumprir.\n\nSalve e compartilhe com quem tem plano de saúde.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PlanoDeSaúde #ANS #DireitoDoConsumidor #Saúde #SãoJoséDosPinhais",
+  "legenda_linkedin": "Plano de saúde tem prazo máximo para marcar consulta? Tem, e muita gente não sabe.\n\nPela ANS: consulta básica (pediatria, clínica médica, cirurgia geral, ginecologia e obstetrícia) em até 7 dias úteis; demais especialidades em até 14 dias úteis; urgência e emergência, imediato.\nSem prestador disponível, a operadora deve indicar alternativa, inclusive fora da rede, e, se o beneficiário tiver de pagar por falta de garantia, reembolsar integralmente em até 30 dias.\n\nVale compartilhar com profissionais de RH que administram planos coletivos.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PlanoDeSaúde #ANS #DireitoDoConsumidor",
+  "fontes": [
+   "https://www.gov.br/ans/pt-br/assuntos/consumidor/prazos-maximos-de-atendimento",
+   "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilhaprazosmximosdeatendimento2025_1.pdf"
+  ]
+ },
+ "comentarios_linkedin": [
+  "Corretor ou imobiliária (post sobre venda de imóvel ou documentação): “Complementando: na compra, o IPTU em atraso passa ao adquirente, salvo prova de quitação no título (CTN, art. 130), e o débito de condomínio também acompanha a unidade (Código Civil, art. 1.345). Pedir as certidões antes da escritura evita surpresa para todos.”",
+  "Síndico ou administradora (post sobre inadimplência no condomínio): “Bom lembrete para o início do ano. Pelo Código Civil, a multa por atraso é de até 2% sobre o débito, com juros da convenção ou, na falta, os do art. 406 (art. 1.336, § 1º). Deixar isso claro no boleto reduz questionamentos.”",
+  "Contador (post sobre organização financeira em janeiro): “Vale revisar as faturas do começo do ano: o CDC garante a devolução em dobro do que foi pago indevidamente, salvo engano justificável (art. 42, parágrafo único). Guardar comprovantes e protocolos faz toda a diferença.”"
+ ]
+}

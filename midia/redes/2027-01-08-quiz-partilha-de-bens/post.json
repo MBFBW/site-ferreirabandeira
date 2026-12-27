@@ -1,0 +1,78 @@
+{
+ "area": "Família",
+ "titulo": "Quiz: entra ou não entra na partilha?",
+ "data_hora": "2027-01-08T12:00:00-03:00",
+ "data_hora_linkedin": "2027-01-08T08:00:00-03:00",
+ "link": "/partilha-de-bens/",
+ "slides": [
+  {
+   "tipo": "capa",
+   "emoji": "💍",
+   "tag": "Quiz",
+   "titulo": "Entra ou não entra na partilha?",
+   "subtitulo": "Comunhão parcial de bens, o regime mais comum. Responda antes de virar."
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 1",
+   "titulo": "A herança que um recebeu durante o casamento é dividida no divórcio?",
+   "paragrafos": [
+    "<b>A)</b> Sim, tudo o que entrou no casamento é dividido.",
+    "<b>B)</b> Não, a herança fica só com quem herdou.",
+    "<b>C)</b> Só metade."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B",
+   "paragrafos": [
+    "Na comunhão parcial, ficam fora da partilha os bens que cada um tinha ao casar e os recebidos por <b>doação ou herança</b>, mesmo durante o casamento."
+   ],
+   "lei": "Código Civil, art. 1.659, I"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Pergunta 2",
+   "titulo": "O carro comprado durante o casamento, só no nome de um, entra?",
+   "paragrafos": [
+    "<b>A)</b> Não, fica com quem está no documento.",
+    "<b>B)</b> Sim, entra na partilha.",
+    "<b>C)</b> Só se os dois pagaram."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "tag": "Resposta",
+   "titulo": "Letra B",
+   "paragrafos": [
+    "Bens comprados durante o casamento entram na comunhão, <b>ainda que só em nome de um</b> dos cônjuges."
+   ],
+   "lei": "Código Civil, art. 1.660, I"
+  },
+  {
+   "tipo": "texto",
+   "tag": "Bônus",
+   "titulo": "E o aluguel do apartamento que um já tinha antes?",
+   "paragrafos": [
+    "O apartamento é bem particular. Mas os <b>aluguéis recebidos durante o casamento</b> são frutos e entram na comunhão."
+   ],
+   "lei": "Código Civil, art. 1.660, V"
+  },
+  {
+   "tipo": "fechamento",
+   "tag": "Para não errar",
+   "titulo": "Na separação, reúna",
+   "itens": [
+    "Certidão de casamento e pacto, se houver.",
+    "Datas e documentos de compra dos bens.",
+    "Comprovantes de herança ou doação recebidas."
+   ]
+  }
+ ],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+ ],
+ "legenda": "💍 Herança entra na partilha? E o carro que está só no nome de um?\n\nFaça o quiz: arraste para o lado, responda antes de ver a resposta e conte nos comentários quantas acertou.\n\nSalve e compartilhe com quem vai casar ou está se separando.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\n🔗 https://ferreirabandeira.adv.br/partilha-de-bens/?utm_source=redes&utm_medium=social&utm_campaign=posts (no Instagram, link na bio)\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#PartilhaDeBens #Divórcio #DireitoDeFamília #RegimeDeBens #SãoJoséDosPinhais",
+ "legenda_linkedin": "Herança recebida durante o casamento entra na partilha? Na comunhão parcial, não.\n\nExcluem-se da comunhão os bens que cada cônjuge já tinha e os recebidos por doação ou herança (Código Civil, art. 1.659, I).\nEntram os bens adquiridos onerosamente durante o casamento, ainda que só em nome de um (art. 1.660, I).\nTambém entram os frutos, como aluguéis, dos bens comuns ou particulares percebidos durante o casamento (art. 1.660, V).\n\nVale compartilhar com contadores e corretores que atendem casais na compra de imóveis.\n\nFicou com dúvida? Comente ou envie uma mensagem.\n\nhttps://ferreirabandeira.adv.br/partilha-de-bens/?utm_source=linkedin&utm_medium=social&utm_campaign=posts\n\nMaurício Barreto de Ferreira Bandeira · OAB/PR 88.257\n\n#DireitoDeFamília #PartilhaDeBens #RegimeDeBens"
+}
